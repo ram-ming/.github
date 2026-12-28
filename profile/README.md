@@ -2,9 +2,9 @@
 
 When free RAM gets low, Ram-Ming asks Windows to compress the memory of apps you are not using. They stay open, and what you are doing now gets the room. Free, open source, and by [ATLAS-XV](https://github.com/ATLAS-XV). This is a beta.
 
-<a href="https://github.com/ATLAS-XV/Ram-Ming/releases/latest/download/Ram-Ming-Setup.exe"><img src="https://raw.githubusercontent.com/ram-ming/.github/main/profile/download.png" width="320" alt="Download Ram-Ming: installer for Windows 10 and 11, free"></a>
+<a href="https://github.com/ATLAS-XV/Com-Manding/releases/latest/download/Com-Manding-Setup.exe"><img src="https://raw.githubusercontent.com/ram-ming/.github/main/profile/download.png" width="320" alt="Get Ram-Ming with Com-Manding, for Windows 10 and 11, free"></a>
 
-Read [this](https://ram-ming.github.io/#install) before you install: Windows may warn you, and the page shows how to check the file.
+The button downloads [Com-Manding](https://ram-ming.github.io/com-manding/), the launcher for all apps of ATLAS-XV: press Install next to Ram-Ming in it. Read [this](https://ram-ming.github.io/#install) before you install: Windows may warn you, and the page shows how to check the file.
 
 | | |
 | --- | --- |
